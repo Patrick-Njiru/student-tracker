@@ -1,7 +1,7 @@
 import './App.css';
-import Container  from './Container';
-import NavBar from './NavBar';
-import StudentTable from './StudentTable';
+import Container  from './components/Container/Container';
+import NavBar from './components/Navbar/NavBar';
+// import StudentTable from './StudentTable';
 
 
 
